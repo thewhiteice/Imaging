@@ -15,7 +15,7 @@ import numpy as np
 from scipy.spatial.distance import cdist
 
 from src.beamforming import das_beamform_iq_cf
-from src.plotting import plot_images
+from src.plotting import plot_dBimage, plot_images
 from src.signal_utils import das_trace
 
 
@@ -138,6 +138,8 @@ def main():
 
     # ----- 可视化 -----
     fig3, _ = plot_images(img_norm, img_dB, defect_pos, name="IQ CF", dx=dx)
+
+    _, _ = plot_dBimage(img_dB, defect_pos, name="IQ CF", dx=dx)
 
     # 可视化回波
     plt.figure()

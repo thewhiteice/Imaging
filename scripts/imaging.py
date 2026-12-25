@@ -106,4 +106,14 @@ if __name__ == "__main__":
         ax.set_title(title)
 
     fig.tight_layout()
+    
+    fig, ax = plt.subplots(1, 1, figsize=(7, 6))
+    data = img_dB
+    title = f"{name} Fig dB"
+
+    im = ax.imshow(data, cmap="jet", aspect="auto", origin="upper")
+    fig.colorbar(im, ax=ax)
+    ax.set_title(title)
+
+    fig.tight_layout()
     plt.show()

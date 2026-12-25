@@ -44,7 +44,7 @@ sensor_positions = [sensor_x(:), sensor_y(:)];
 rx_idx = round(n_sensors/2);
 
 % 缺陷位置定义
-n_points = 0;
+n_points = 4;
 r_points_num = 8;
 r_points_range = 0: r_points_num-1;
 row_range = 0:r_points_num-1;
